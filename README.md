@@ -8,7 +8,7 @@
 ***    *****    *****
 ```
 
- --------- The associated DOI of this pre-release is: DOI: ......  ---------
+ --------- The associated DOI of this pre-release is: DOI: 10.5281/zenodo.25522630  ---------
 
 # PIV_pre-post_LAAO
 Repository of results of the PIV analysis includes three folders:
